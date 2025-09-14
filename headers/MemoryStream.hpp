@@ -60,7 +60,7 @@ public:
 
     void		Write( const PlayerData& player)
     {
-        Write(player.uint32_t);
+        Write(player.uint32_tt);
         Write(player.name);
     }
     
@@ -282,7 +282,7 @@ public:
     
     void Read( PlayerData& player)
     {
-        Read(player.uint32_t);
+        Read(player.uint32_tt);
         Read(player.name);
     }
     

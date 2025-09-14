@@ -14,6 +14,8 @@
 #include <sstream>
 #include <iostream>
 #include <cassert>
+#include <algorithm>
+
 
 uint8_t Factory::numinstantiated = 0;
 

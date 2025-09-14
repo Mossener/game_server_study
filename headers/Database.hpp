@@ -9,7 +9,7 @@
 #ifndef Database_hpp
 #define Database_hpp
 
-#include <mysql.h>
+#include <mysql/mysql.h>
 
 #include <iostream>
 #include <vector>

@@ -1,0 +1,67 @@
+[
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/Computer.cpp.o -c /home/yurika/c_work_area/garuna/sources/Computer.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/Computer.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/Database.cpp.o -c /home/yurika/c_work_area/garuna/sources/Database.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/Database.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/Factory.cpp.o -c /home/yurika/c_work_area/garuna/sources/Factory.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/Factory.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/GameLevel.cpp.o -c /home/yurika/c_work_area/garuna/sources/GameLevel.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/GameLevel.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/GameWorld.cpp.o -c /home/yurika/c_work_area/garuna/sources/GameWorld.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/GameWorld.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/LanHouse.cpp.o -c /home/yurika/c_work_area/garuna/sources/LanHouse.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/LanHouse.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/Mail.cpp.o -c /home/yurika/c_work_area/garuna/sources/Mail.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/Mail.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/MailNotification.cpp.o -c /home/yurika/c_work_area/garuna/sources/MailNotification.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/MailNotification.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/MemoryStream.cpp.o -c /home/yurika/c_work_area/garuna/sources/MemoryStream.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/MemoryStream.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/MessageAction.cpp.o -c /home/yurika/c_work_area/garuna/sources/MessageAction.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/MessageAction.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/NetworkServer.cpp.o -c /home/yurika/c_work_area/garuna/sources/NetworkServer.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/NetworkServer.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/sources/Object.cpp.o -c /home/yurika/c_work_area/garuna/sources/Object.cpp",
+  "file": "/home/yurika/c_work_area/garuna/sources/Object.cpp"
+},
+{
+  "directory": "/home/yurika/c_work_area/garuna/build",
+  "command": "/usr/bin/g++  -I/home/yurika/c_work_area/garuna/-I/usr/include/mysql -I/home/yurika/c_work_area/garuna/headers -g -o CMakeFiles/garuna.dir/main.cpp.o -c /home/yurika/c_work_area/garuna/main.cpp",
+  "file": "/home/yurika/c_work_area/garuna/main.cpp"
+}
+]

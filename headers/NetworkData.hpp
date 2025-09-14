@@ -11,6 +11,7 @@
 
 #include "Math.hpp"
 #include <string>
+#include <cstring>
 #include <cassert>
 
 class DataBus
@@ -122,9 +123,9 @@ public:
 struct PlayerData
 {
 public:
-    PlayerData() : uint32_t(0), name(""){}
-    PlayerData(uint32_t i, std::string n) : uint32_t(i), name(n){}
-    uint32_t uint32_t;
+    PlayerData() : uint32_tt(0), name(""){}
+    PlayerData(uint32_t i, std::string n) : uint32_tt(i), name(n){}
+    uint32_t uint32_tt;
     std::string name;
 };
 

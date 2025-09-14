@@ -6,7 +6,7 @@
 //  Copyright © 2016 d2server. All rights reserved.
 //
 
-#include "networkserver.hpp"
+#include "NetworkServer.hpp"
 #include "GameWorld.hpp"
 #include "Factory.hpp"
 #include "Database.hpp"

@@ -57,7 +57,7 @@ public:
     int static getRequiredLevelExperience(const uint16_t& level)
 		{return 85/3*(static_cast<int>(pow(level,3))-6*static_cast<int>(pow(level,2)) + 17 * level - 12);}
     
-	int getRemainingExperienceToLevel()	       const;
+	int getRemainingExperienceToLevel()	       const{ return getRequiredLevelExperience(mLevel + 1) - mExperience; }
     
     const std::string&  getName ()             const  {return mName;}
     const uint16_t&     getHealth ()           const  {return mHealth;}
@@ -89,13 +89,22 @@ public:
     bool addExperience  (uint16_t value)                {mExperience += std::move(value); return getRemainingExperienceToLevel() <= 0;}
     void setLevel       (uint16_t value)                {mLevel = std::move(value);}
     void levelUp        ()                              {mLevel++;}
-	void updateStats	();
+	void updateStats	()                              {
+        mMaxHealth = 100 + (mLevel - 1) * 20;
+        mHealth = mMaxHealth;
+        mMaxStamina = 100 + (mLevel - 1) * 10;
+        mStamina = mMaxStamina;
+        mAttack = 10 + (mLevel - 1) * 5;
+        mArmor = 5 + (mLevel - 1) * 2;
+        mDefense = 10 + (mLevel - 1) * 3;
+        mMovementSpeed = 5 + (mLevel - 1);
+    }
 
 	void setAttackSuccess		(uint8_t chance) { s_attackChanceSuccess = std::move(chance); }
 	void setMinAttackDistance	(double dist)		{ s_minimumdistancefromtarget = std::move(dist); }
 	void setAttackSpeed			(double speed)		{ s_attackSpeed = std::move(speed); }
 
-	void move(MovementDirection diretion);
+	void move(MovementDirection diretion) { s_lastDirection = diretion; s_t_movement.reset(); }
 	void attack()					{ s_t_attack.reset(); }
 	void setTarget(const Body* t) { s_target = t; }
 

@@ -1,0 +1,3 @@
+/home/yurika/c_work_area/garuna/build/CMakeFiles/garuna.dir
+/home/yurika/c_work_area/garuna/build/CMakeFiles/edit_cache.dir
+/home/yurika/c_work_area/garuna/build/CMakeFiles/rebuild_cache.dir

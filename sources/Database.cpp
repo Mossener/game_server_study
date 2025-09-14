@@ -7,7 +7,7 @@
 //
 
 #include "Database.hpp"
-
+#include <mysql/mysql.h>
 uint8_t DatabaseIO::numinstantiated = 0;
 
 bool DatabaseIO::loadPlayer(const uint32_t& databaseid, Player& player)
